@@ -5,7 +5,7 @@
 
 import marimo
 
-__generated_with = "0.25.2"
+__generated_with = "0.24.0"
 app = marimo.App(width="medium", auto_download=["html"])
 
 
@@ -15,6 +15,14 @@ def _():
     import pandas as pd
 
     return mo, pd
+
+
+@app.cell(hide_code=True)
+def _(mo):
+    mo.md(r"""
+    command to run a notebook: uv run marimo edit --no-sandbox (file name)
+    """)
+    return
 
 
 @app.cell(hide_code=True)
